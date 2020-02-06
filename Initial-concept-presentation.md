@@ -1,0 +1,1 @@
+Presented all 3 ideas to the class and the best one has been chosen to work on for the project.
