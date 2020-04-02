@@ -6,3 +6,4 @@ Blogs:
 [05/03/2020](https://github.com/MachJacob/AVP-Happy-Little-Experience/wiki/05-03-2020)  
 [19/03/2020](https://github.com/MachJacob/AVP-Happy-Little-Experience/wiki/19-03-2020)  
 [26/03/2020](https://github.com/MachJacob/AVP-Happy-Little-Experience/wiki/26-03-2020)  
+[02/04/2020](https://github.com/MachJacob/AVP-Happy-Little-Experience/wiki/02-04-2020)  
